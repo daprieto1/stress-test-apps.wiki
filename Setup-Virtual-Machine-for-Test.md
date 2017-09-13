@@ -15,7 +15,7 @@ sudo apt-get update
 sudo apt-get install default-jdk
 ```
 
-## NVM
+## NVM - Gulp - PM2
 [Install NVM documentation](https://www.digitalocean.com/community/tutorials/como-instalar-node-js-en-ubuntu-16-04-es)
 ```
 sudo apt-get update
@@ -25,6 +25,8 @@ bash install_nvm.sh
 source ~/.profile
 nvm install 7.7.4
 nvm use 7.7.4
+npm install --global gulp
+npm install --global pm2
 ```
 
 ## Install Gatling Test Project
