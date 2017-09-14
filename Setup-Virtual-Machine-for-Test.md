@@ -38,4 +38,5 @@ git clone https://bizagidev.visualstudio.com/DefaultCollection/ToolsAndLibs/_git
 ## Install VMAPI-stress-client
 ```
 git clone https://github.com/daprieto1/stress-test-apps.git
+pm2 start app.js --name="VMAPI-stress-client"
 ```
