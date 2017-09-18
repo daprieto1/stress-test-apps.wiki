@@ -1,7 +1,7 @@
 ## Install Apache
 ```
 sudo apt-get update
-sudo apt-get install apache2
+sudo apt-get - y install apache2
 sudo ufw allow 'Apache Full'
 sudo ufw allow 'OpenSSH'
 sudo ufw allow ssh
@@ -12,14 +12,14 @@ sudo ufw enable
 ## Install Java
 ```
 sudo apt-get update
-sudo apt-get install default-jdk
+sudo apt-get -y install default-jdk
 ```
 
 ## NVM - Gulp - PM2 - Yarn
 [Install NVM documentation](https://www.digitalocean.com/community/tutorials/como-instalar-node-js-en-ubuntu-16-04-es)
 ```
 sudo apt-get update
-sudo apt-get install build-essential libssl-dev
+sudo apt-get -y install build-essential libssl-dev
 curl -sL https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh -o install_nvm.sh
 bash install_nvm.sh
 source ~/.profile
